@@ -1,0 +1,1 @@
+Validating login through saucedemo
